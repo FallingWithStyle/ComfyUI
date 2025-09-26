@@ -3,8 +3,8 @@ module.exports = {
     {
       name: 'comfyui',
       script: 'main.py',
-      cwd: '/Users/patrick/ComfyUI',
-      interpreter: '/Users/patrick/ComfyUI/comfyui-venv/bin/python',
+      cwd: '/Users/patrick/Documents/Projects/Dev/ComfyUI',
+      interpreter: '/Users/patrick/Documents/Projects/Dev/ComfyUI/comfyui-venv/bin/python',
       args: '--listen 0.0.0.0 --port 8188 --verbose INFO',
       env: {
         NODE_ENV: 'production'
